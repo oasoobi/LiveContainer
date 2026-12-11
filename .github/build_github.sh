@@ -41,7 +41,7 @@ mv ./tmp/SideStoreSupport.framework Payload/LiveContainer.app/Frameworks
 
 # download SideStore
 cd tmp
-wget https://files.oasobi.me/u/c35b60ce/SideStore-0.7.0%2Bb136803.ipa
+wget -O SideStore.ipa https://files.oasobi.me/u/0386a2f2/SideStore.ipa
 unzip SideStore.ipa
 cd ..
 
